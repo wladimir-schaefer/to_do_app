@@ -50,3 +50,6 @@ When generating code:
 # Interview Readiness
 The code should be easy to explain verbally.
 Avoid patterns that would be difficult for a junior developer to justify in an interview.
+
+# Implementation Plan
+Save the implementation plan in the file implementation_plan.md (steps and reasoning)
